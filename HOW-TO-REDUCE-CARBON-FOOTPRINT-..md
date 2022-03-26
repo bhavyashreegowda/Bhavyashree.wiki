@@ -3,7 +3,7 @@
 |ROLL NUMBER|648(02FE21BCH029)|
 |GROUP NUMBER|F8|
 
- How to reduce my carbon footprint.
+ # How to reduce my carbon footprint.
 
 Eating, travelling, heating your home… What's the carbon footprint of these activities and how can we make more climate-friendly choices?
 
