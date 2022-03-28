@@ -5,7 +5,7 @@
 
  # How to reduce my carbon footprint.
 
-Eating, travelling, heating your home… What's the carbon footprint of these activities and how can we make more climate-friendly choices?
+ What's the carbon footprint of these activities and how can we make more climate-friendly choices?
 
 When you drive your car, buy a pair of sneakers or grill a steak, you contribute to the emission of carbon dioxide and other greenhouse gases into the atmosphere. It’s your carbon footprint. Many countries, institutions and companies have committed to reduce their emissions while the EU has even set the objective of being “climate neutral” by 2050. As an individual, you can also estimate your carbon footprint and reduce it. Discover how.
 
