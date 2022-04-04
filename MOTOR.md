@@ -6,3 +6,4 @@
 
 # QUESTION NO 2
 
+![ques2](https://user-images.githubusercontent.com/97152108/161473922-4d8dd111-de77-4610-9885-56e6ada0d4be.jpeg)
